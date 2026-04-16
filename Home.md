@@ -87,11 +87,11 @@ Welcome to the usmangoni wiki!
     </section>
     <section id="contact">
         <h2>Contact Us</h2>
-        <p>Email: info@usmangoni.com</p>
-        <p>Phone: +880123456789</p>
+        <p>Email: info@usmangoni.id@gmail.com</p>
+        <p>Phone: +8801935942511</p>
     </section>
     <footer>
         <p>&copy; 2026 Usman Goni. All Rights Reserved.</p>
     </footer>
 </body>
-</html>
+</html>v
